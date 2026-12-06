@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+*.pem
+*.key
+ACN_Project/extracts/
+ACN_Project/year/cache/
+ACN_Project/budget_ledger.json
+*.parquet
+*.npy
+*.jsonl
