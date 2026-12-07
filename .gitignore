@@ -12,3 +12,6 @@ ACN_Project/budget_ledger.json
 *.parquet
 *.npy
 *.jsonl
+
+report-data.zip
+reproduced/
